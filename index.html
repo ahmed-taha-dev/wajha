@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>واجهة — برامج وصفحات للمحلات في الإمارات</title>
+<meta name="description" content="واجهة: تصميم وبرمجة صفحات وبرامج صغيرة للمحلات والحضانات والمشاريع الصغيرة في الإمارات — حضور وانصراف، منيو إلكتروني، شيفتات، وصفحة للمحل. عربي وإنجليزي، ويعمل على الموبايل.">
+<meta name="theme-color" content="#04231c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="واجهة — برامج وصفحات للمحلات في الإمارات">
+<meta property="og:description" content="صفحات وبرامج صغيرة بتشغّل شغلك في الإمارات: حضور وانصراف، منيو إلكتروني، شيفتات، وصفحة لمحلك. عربي وإنجليزي، ويعمل على الموبايل.">
+<meta property="og:locale" content="ar_AR">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --em-950:#021813; --em-900:#04231c; --em-800:#073328; --em-700:#0b4436;
+  --gold:#d7b26d; --gold-2:#f4dfa8; --gold-3:#a9822f;
+  --cream:#f6efdd; --cream-2:#cfc4a8; --ink-dim:#9db3a8;
+  --line:rgba(215,178,109,.28);
+  --font-display:"Amiri","Noto Naskh Arabic","Traditional Arabic",serif;
+  --font-ui:"Tajawal","Noto Sans Arabic",system-ui,"Segoe UI",Tahoma,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  min-height:100dvh; font-family:var(--font-ui); color:var(--cream);
+  background:var(--em-950);
+  background-image:
+    radial-gradient(120% 70% at 50% -12%, #0d5341 0%, rgba(6,45,36,.6) 42%, rgba(2,24,19,0) 72%),
+    radial-gradient(80% 50% at 100% 100%, rgba(215,178,109,.10) 0%, rgba(2,24,19,0) 60%),
+    radial-gradient(90% 60% at 0% 20%, rgba(11,68,54,.55) 0%, rgba(2,24,19,0) 65%);
+  background-attachment:fixed;
+  overflow-x:hidden;
+  line-height:1.8;
+}
+body::before{
+  content:""; position:fixed; inset:-10%; pointer-events:none; z-index:0; opacity:.35;
+  background-image:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='%23d7b26d' stroke-opacity='0.16' stroke-width='1'%3E%3Cpath d='M80 0 L160 80 L80 160 L0 80 Z'/%3E%3Cpath d='M80 26 L134 80 L80 134 L26 80 Z'/%3E%3Ccircle cx='80' cy='80' r='9'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:160px 160px;
+  -webkit-mask-image:radial-gradient(75% 60% at 50% 4%, #000 0%, transparent 78%);
+  mask-image:radial-gradient(75% 60% at 50% 4%, #000 0%, transparent 78%);
+}
+.wrap{position:relative; z-index:1; width:100%; max-width:620px; margin:0 auto; padding:26px 18px calc(30px + env(safe-area-inset-bottom))}
+
+/* ===== الهيرو ===== */
+.hero{text-align:center; padding:10px 0 26px}
+.mark{width:76px;height:76px;margin:0 auto 14px;display:block;filter:drop-shadow(0 6px 18px rgba(215,178,109,.22))}
+.brand{
+  font-family:var(--font-display); font-weight:700; font-size:clamp(34px,11vw,46px);
+  margin:0 0 6px; letter-spacing:.5px;
+  background:linear-gradient(180deg,#fff7e3 6%,var(--gold-2) 38%,var(--gold) 62%,#b98f3f 100%);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.latin{font-size:12px;letter-spacing:.32em;color:var(--gold-3);text-transform:uppercase;margin:0 0 14px}
+.hook{font-family:var(--font-display);font-size:clamp(21px,6.2vw,26px);color:var(--gold-2);margin:0 auto 10px;max-width:22ch;line-height:1.6}
+.sub{margin:0 auto;max-width:36ch;color:var(--cream-2);font-size:14px;line-height:1.95}
+.rule{width:70px;height:1px;margin:18px auto 0;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+.cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+  padding:12px 20px;border-radius:14px;font-weight:700;font-size:14px;
+  border:1px solid var(--line); color:var(--em-950);
+  background:linear-gradient(180deg,var(--gold-2),var(--gold));
+  box-shadow:0 12px 26px -14px rgba(215,178,109,.7);
+}
+.btn.ghost{background:transparent;color:var(--gold-2);box-shadow:none}
+
+/* ===== العناوين ===== */
+.sec{margin:0 0 26px}
+.sec > h2{
+  font-family:var(--font-display);font-size:24px;color:var(--gold-2);font-weight:700;
+  margin:0 0 4px;display:flex;align-items:center;gap:10px;
+}
+.sec > h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.sec > p.hint{margin:0 0 14px;color:var(--ink-dim);font-size:13px}
+
+/* ===== البطاقات ===== */
+.card{
+  position:relative;margin:0 0 12px;padding:18px 16px;border-radius:20px;
+  background:linear-gradient(180deg,rgba(9,58,47,.82),rgba(4,32,25,.9));
+  border:1px solid var(--line);
+  box-shadow:0 18px 40px -26px rgba(0,0,0,.9), inset 0 1px 0 rgba(246,239,221,.05);
+}
+.card h3{font-size:16.5px;margin:0 0 6px;color:var(--gold-2);font-weight:700;display:flex;align-items:center;gap:9px}
+.card h3 svg{width:20px;height:20px;flex:none;color:var(--gold)}
+.card p{margin:0;color:var(--cream-2);font-size:13.5px;line-height:1.95}
+.card .who{display:inline-block;margin-top:9px;font-size:12px;color:var(--gold-3);border:1px dashed var(--line);border-radius:9px;padding:2px 9px}
+
+/* ===== المزايا ===== */
+.why{display:grid;gap:10px}
+.why .row{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:16px;background:rgba(7,51,40,.55);border:1px solid rgba(215,178,109,.16)}
+.why .row svg{width:18px;height:18px;flex:none;margin-top:3px;color:var(--gold)}
+.why .row b{display:block;font-size:14px;color:var(--gold-2);font-weight:700;margin-bottom:2px}
+.why .row span{font-size:13px;color:var(--cream-2)}
+
+/* ===== أعمالنا ===== */
+.work a{
+  display:block;text-decoration:none;color:inherit;padding:16px;border-radius:18px;
+  border:1px solid var(--line);background:linear-gradient(180deg,rgba(9,58,47,.7),rgba(4,32,25,.85));
+  margin-bottom:10px;
+}
+.work a .t{font-family:var(--font-display);font-size:19px;color:var(--gold-2);font-weight:700;margin-bottom:4px}
+.work a .d{font-size:13px;color:var(--cream-2)}
+.work a .u{display:block;margin-top:8px;font-size:12px;color:var(--gold-3);direction:ltr;text-align:left;font-family:ui-monospace,monospace;word-break:break-all}
+
+/* ===== الخطوات ===== */
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.steps li{position:relative;padding:14px 52px 14px 16px;border-radius:16px;background:rgba(7,51,40,.55);border:1px solid rgba(215,178,109,.16);font-size:13.5px;color:var(--cream-2)}
+.steps li::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:13px;right:14px;width:26px;height:26px;border-radius:50%;
+  display:grid;place-items:center;font-family:var(--font-display);font-weight:700;font-size:15px;
+  color:var(--em-950);background:linear-gradient(180deg,var(--gold-2),var(--gold));
+}
+.steps li b{color:var(--gold-2);display:block;font-size:14px;margin-bottom:2px}
+
+/* ===== التواصل ===== */
+.contact{
+  text-align:center;padding:24px 18px;border-radius:22px;
+  background:linear-gradient(180deg,rgba(11,68,54,.9),rgba(4,32,25,.95));
+  border:1px solid var(--line);box-shadow:0 20px 44px -28px rgba(0,0,0,.9);
+}
+.contact h2{font-family:var(--font-display);font-size:23px;color:var(--gold-2);margin:0 0 8px}
+.contact p{margin:0 auto;max-width:34ch;color:var(--cream-2);font-size:13.5px;line-height:1.95}
+footer{margin-top:22px;text-align:center;color:var(--ink-dim);font-size:12px;line-height:2}
+footer .sep{display:block;width:44px;height:1px;margin:0 auto 10px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <path d="M13 55V29a19 19 0 0 1 38 0v26" stroke="#d7b26d" stroke-width="3" stroke-linecap="round"/>
+      <path d="M22 55V30a10 10 0 0 1 20 0v25" stroke="#f4dfa8" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+      <path d="M6 55h52" stroke="#d7b26d" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="32" cy="22" r="2.4" fill="#f4dfa8"/>
+    </svg>
+    <h1 class="brand">واجهة</h1>
+    <p class="latin">WAJHA</p>
+    <p class="hook">محلّك يستاهل واجهة.</p>
+    <p class="sub">بصمّم وأبرمج صفحات وبرامج صغيرة للمحلات والحضانات والمشاريع الصغيرة في الإمارات — عربي وإنجليزي، ويشتغل على الموبايل قبل أي حاجة.</p>
+    <div class="cta">
+      <a class="btn" href="#work">شوف شغلنا</a>
+      <a class="btn ghost" href="#contact">عايز أعرف أكتر</a>
+    </div>
+    <div class="rule"></div>
+  </header>
+
+  <section class="sec" id="services">
+    <h2>بنعمل إيه</h2>
+    <p class="hint">برامج صغيرة على قد شغلك — مش أنظمة كبيرة ومكلّفة. بنشتغل مع محلات ومشاريع صغيرة في الإمارات.</p>
+
+    <div class="card">
+      <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg> حضور وانصراف</h3>
+      <p>كل واحد يسجّل دخوله وخروجه من موبايله، والتقرير الشهري يطلع جاهز — للمدارس والحضانات والمصانع وأي مكان فيه شيفتات.</p>
+      <span class="who">اتعمل فعلاً: سجل حركة المعلمين</span>
+    </div>
+
+    <div class="card">
+      <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 3h16v18l-4-2-4 2-4-2-4 2z"/><path d="M8 8h8M8 12h8M8 16h4"/></svg> منيو إلكتروني</h3>
+      <p>منيو بصور وأسعار يفتح من QR على الترابيزة، وتعدّل السعر أو تخفي صنف في دقايق من غير ما تطبع من جديد.</p>
+    </div>
+
+    <div class="card">
+      <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg> صفحة المحل</h3>
+      <p>صفحة سريعة باسم محلك: صور الشغل، الموقع على الخريطة، ساعات العمل، وزرار واتساب للطلب — وتظهر لما حد يدوّر عليك.</p>
+    </div>
+
+    <div class="card">
+      <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 7v5l3 2"/><circle cx="12" cy="12" r="9"/></svg> شيفتات ومواعيد</h3>
+      <p>جدول شيفتات الموظفين والمناوبات والإجازات، وكل واحد يشوف دوره من موبايله بدل جروب الواتساب.</p>
+    </div>
+
+    <div class="card">
+      <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 21H3l5.3-9.7a4 4 0 0 0 5-5"/><path d="M12 3v4"/></svg> متابعة بعد التسليم</h3>
+      <p>تعديلات، نسخة احتياطية، ودعم لو حصل عطل — باتفاق شهري واضح، ورد في نفس اليوم.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="why">
+    <h2>ليه واجهة</h2>
+    <div class="why">
+      <div class="row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><b>عربي وإنجليزي</b><span>الصفحة عربي باتجاه صح من أول يوم، وإنجليزي كمان لو زباينك بيتكلموا إنجليزي.</span></div>
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><b>الموبايل الأول</b><span>أغلب الناس هتفتحه من التليفون، فبيتبني على مقاس التليفون وبعدها الشاشة الكبيرة.</span></div>
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><b>قريب منك</b><span>في الإمارات، فنتقابل في المحل أو نتكلم أونلاين، وأوريك الشغل على أرض الواقع.</span></div>
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><b>بياناتك تفضل عندك</b><span>الشغل على حسابك أو جهازك، ومفيش بيانات عملاء بتتباع أو تتشارك مع حد.</span></div>
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><b>عرض سعر مكتوب</b><span>السعر والمدة واللي هتاخده — كله مكتوب قبل ما نبدأ، ومفيش مفاجآت في النص.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec work" id="work">
+    <h2>شغلنا</h2>
+    <p class="hint">حاجات اتعملت بالفعل وتقدر تفتحها من موبايلك دلوقتي.</p>
+    <a href="https://ahmed-taha-dev.github.io/apps-hub/" target="_blank" rel="noopener">
+      <div class="t">برامج زاد المسلم</div>
+      <div class="d">خمسة تطبيقات عربية (حاسبة الزكاة، مواقيت الصلاة والقبلة، المسبحة، زاد اليوم، رفيق الحافظ) بتشتغل من غير إنترنت بعد أول فتح.</div>
+      <span class="u">ahmed-taha-dev.github.io/apps-hub</span>
+    </a>
+    <a href="https://ahmed-taha-dev.github.io/teacher-gate-log/" target="_blank" rel="noopener">
+      <div class="t">سجل حركة المعلمين</div>
+      <div class="d">نموذج لبرنامج حضور وانصراف: كل معلم يسجّل دخوله وخروجه، والتقرير الشهري يطلع جاهز.</div>
+      <span class="u">ahmed-taha-dev.github.io/teacher-gate-log</span>
+    </a>
+  </section>
+
+  <section class="sec" id="how">
+    <h2>بنشتغل إزاي</h2>
+    <ol class="steps">
+      <li><b>نتكلم الأول</b> في المحل أو أونلاين: تقولي شغلك إيه وعايز إيه، وأقولك أعمل إيه بالظبط وبكام.</li>
+      <li><b>تشوف نموذج</b> تجربة على موبايلك ببيانات حقيقية من شغلك، تعدّل فيها على راحتك.</li>
+      <li><b>التسليم</b> الشغل يبقى على حسابك، وأوريك تديره بنفسك، وبعدها المتابعة لو حبيت.</li>
+    </ol>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>نبدأ منين؟</h2>
+    <p>اللينك ده بيوصلك مني على الواتساب. رُد على نفس الرسالة وقولي شغلك إيه، وأنا أرد عليك بعرض سعر مكتوب في أقرب وقت.</p>
+  </section>
+
+  <footer>
+    <span class="sep"></span>
+    واجهة · برامج وصفحات للمحلات والمشاريع الصغيرة في الإمارات<br>
+    تصميم وإعداد: أحمد محمد طه · ٢٠٢٦
+  </footer>
+
+</div>
+</body>
+</html>
