@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>نموذج تجريبي — سجل الحضور والانصراف</title>
+<meta name="theme-color" content="#0b4436">
+<style>
+:root{--em-950:#021713;--em-900:#04231c;--em-800:#073328;--gold:#d7b26d;--gold-2:#f4dfa8;--cream:#f7f1e2;--cream-2:#cbbfa4;--ink-dim:#93a89e}
+*{box-sizing:border-box}
+body{margin:0;font-family:"IBM Plex Sans Arabic","Noto Sans Arabic",system-ui,Tahoma,sans-serif;background:#f3efe4;color:#123;line-height:1.7}
+a{color:inherit}
+.top{background:linear-gradient(180deg,#0b4436,#073328);color:#fff;padding:14px 16px 18px}
+.top .row{display:flex;align-items:center;gap:10px}
+.top .logo{width:34px;height:34px;border-radius:11px;background:rgba(215,178,109,.16);border:1px solid rgba(215,178,109,.4);display:grid;place-items:center;flex:none}
+.top .logo svg{width:19px;height:19px}
+.top .t{font-size:16px;font-weight:700}
+.top .s{font-size:11.5px;color:#cbbfa4}
+.pill{margin-inline-start:auto;font-size:10.5px;border:1px solid rgba(215,178,109,.45);color:var(--gold-2);border-radius:999px;padding:3px 9px;white-space:nowrap}
+.notice{margin:12px 16px 0;background:#fdf6e3;border:1px solid #e6d9b4;color:#8a6d2f;border-radius:12px;padding:8px 12px;font-size:11.5px;text-align:center}
+.h{padding:14px 16px 4px;display:flex;align-items:baseline;gap:8px}
+.h b{font-size:15px;color:#0b4436}
+.h span{font-size:11px;color:#8b8b7a;margin-inline-start:auto}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;padding:8px 16px 4px}
+.kpi{background:#fff;border:1px solid #e7e0cd;border-radius:14px;padding:10px;text-align:center;box-shadow:0 6px 14px -12px rgba(0,0,0,.4)}
+.kpi .n{font-size:20px;font-weight:700;color:#0b4436}
+.kpi .l{font-size:11px;color:#7c8579}
+.kpi.warn .n{color:#b4762a}
+.kpi.bad .n{color:#a33a2f}
+.list{padding:6px 16px 18px;display:grid;gap:9px}
+.item{background:#fff;border:1px solid #e7e0cd;border-radius:14px;padding:11px 12px;display:flex;align-items:center;gap:10px;box-shadow:0 8px 18px -16px rgba(0,0,0,.45)}
+.av{width:34px;height:34px;border-radius:50%;background:#0b4436;color:#f4dfa8;display:grid;place-items:center;font-size:12px;font-weight:700;flex:none}
+.item .nm{font-size:13.5px;font-weight:600}
+.item .tm{font-size:11px;color:#8b8b7a}
+.chip{margin-inline-start:auto;font-size:10.5px;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.ok{background:#e8f3ea;color:#1f6b3a}
+.late{background:#fbf0dd;color:#8a6d2f}
+.off{background:#fbe9e7;color:#a33a2f}
+.nav{position:sticky;bottom:0;background:#fff;border-top:1px solid #e7e0cd;display:grid;grid-template-columns:repeat(4,1fr);padding:8px 6px;font-size:10.5px;color:#8b8b7a;text-align:center}
+.nav b{display:block;color:#0b4436;font-size:11.5px}
+.foot{text-align:center;font-size:10.5px;color:#9a9a88;padding:0 16px 16px}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="row">
+    <span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#f4dfa8" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg></span>
+    <div>
+      <div class="t">سجل الحضور والانصراف</div>
+      <div class="s">لوحة المتابعة اليومية</div>
+    </div>
+    <span class="pill">نموذج تجريبي</span>
+  </div>
+</div>
+
+<div class="notice">بيانات وهمية للعرض فقط — الأسماء والأرقام غير حقيقية</div>
+
+<div class="h"><b>ملخص اليوم</b><span>الأحد ٢٧ ديسمبر</span></div>
+<div class="kpis">
+  <div class="kpi"><div class="n">٦</div><div class="l">حاضر</div></div>
+  <div class="kpi warn"><div class="n">٢</div><div class="l">متأخر</div></div>
+  <div class="kpi bad"><div class="n">١</div><div class="l">غائب</div></div>
+</div>
+
+<div class="h"><b>الفريق</b><span>٩ أفراد</span></div>
+<div class="list">
+  <div class="item">
+    <span class="av">س</span>
+    <div><div class="nm">سامي ع.</div><div class="tm">دخول ٠٧:٥٥ — خروج ١٥:١٠</div></div>
+    <span class="chip ok">حاضر</span>
+  </div>
+  <div class="item">
+    <span class="av">ه</span>
+    <div><div class="nm">هدى م.</div><div class="tm">دخول ٠٨:١٢ — خروج ١٥:٠٥</div></div>
+    <span class="chip late">متأخر ١٢ د</span>
+  </div>
+  <div class="item">
+    <span class="av">ي</span>
+    <div><div class="nm">يوسف ك.</div><div class="tm">دخول ٠٧:٤٨ — خروج ١٥:٠٢</div></div>
+    <span class="chip ok">حاضر</span>
+  </div>
+  <div class="item">
+    <span class="av">ن</span>
+    <div><div class="nm">نورا ح.</div><div class="tm">لم يُسجَّل دخول</div></div>
+    <span class="chip off">غائب</span>
+  </div>
+</div>
+
+<div class="foot">نموذج من «واجهة» — برامج وصفحات للمشاريع الصغيرة</div>
+
+<div class="nav">
+  <div><b>اليوم</b>الحضور</div>
+  <div><b>التقرير</b>الشهري</div>
+  <div><b>الإعدادات</b></div>
+  <div><b>الفريق</b>الأفراد</div>
+</div>
+</body>
+</html>
